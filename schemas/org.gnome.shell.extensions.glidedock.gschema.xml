@@ -48,6 +48,15 @@
       <summary>Maximum magnification</summary>
       <description>How much the icon under the pointer grows, as a multiple of the icon size.</description>
     </key>
+    <key name="magnification-origin" type="s">
+      <choices>
+        <choice value="center"/>
+        <choice value="edge"/>
+      </choices>
+      <default>'center'</default>
+      <summary>Magnification origin</summary>
+      <description>Where magnified icons grow from: their centre, or the screen edge the dock is on, so that they only grow away from it like the macOS dock.</description>
+    </key>
     <key name="dock-opacity" type="d">
       <range min="0.0" max="1.0"/>
       <default>0.85</default>
