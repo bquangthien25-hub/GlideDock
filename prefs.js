@@ -205,7 +205,12 @@ export default class GlideDockPreferences extends ExtensionPreferences {
         const magnify = rows.switch(magnification, 'enable-magnification',
             _('Magnify on hover'), _('Icons near the pointer grow'));
         rows.dependOn(magnify, rows.spin(magnification, 'max-scale',
-            _('Maximum scale'), _('Size of the icon under the pointer, relative to its size at rest'), [1, 2, 0.05], 2));
+            _('Maximum scale'), _('Size of the icon under the pointer, relative to its size at rest'), [1, 2, 0.05], 2),
+        rows.combo(magnification, 'magnification-origin',
+            _('Grow from'), _('Where magnified icons grow from'), [
+                ['center', _('Center')],
+                ['edge', _('Screen edge, like macOS')],
+            ]));
 
         const background = rows.group(_('Background & Blur'));
         rows.spin(background, 'dock-opacity',
